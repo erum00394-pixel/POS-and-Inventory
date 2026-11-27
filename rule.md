@@ -1,0 +1,6 @@
+Create a short, simple, and easy-to-understand `rules.md` file for my **StylePOS** Clothing Shop project based on my `design.md` file. Keep the rules clear and organized into 4 short sections:
+
+1. **Design Rules:** Strictly follow the exact colors (`#F8F9FA`, `#F1EFEA`, `#4F46E5`), `Arial` font, `1280px` width, and compact layout from `design.md`. Do not add extra sections.
+2. **Coding Rules:** Write clean, complete, and responsive HTML/CSS/JS code without any missing parts or placeholders. Make sure the Men/Women/Kids sales chart renders properly.
+3. **Backend & Database Rules (Supabase):** Save all products (with size, color, barcode, and stock count), sales bills, and user roles in Supabase. Automatically reduce stock when a garment is sold.
+4. **Anti-Fraud Security Rules:** Staff can only scan barcodes to make bills—they cannot delete bills, change prices, or give unauthorized discounts. Only the Owner PIN can edit or cancel records, and all actions must be saved in an Audit Log.
